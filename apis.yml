@@ -1,0 +1,28 @@
+aid: minhos-ai
+name: minhOS
+description: 'minhOS is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/minhos-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-10'
+modified: '2026-12-10'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://minhos.ai
+- type: Documentation
+  url: https://minhos.ai/developers/api
+x-submission-notes: OpenAPI https://minhos.ai/openapi.json; REST api.minhos.ai/v1; MCP https://minhos.ai/mcp
+  (7 tools); A2A agent
+x-submission-probe: openapi 200, invented 404
